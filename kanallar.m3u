@@ -1,1 +1,5 @@
 #EXTM3U
+#EXTINF:-1 group-title="Azərbaycan",Azərbaycan TV
+KANALIN_YAYIM_URL_ADRESI
+#EXTINF:-1 group-title="Türkiyə",beIN SPORTS
+BEIN_YAYIM_URL_ADRESI
